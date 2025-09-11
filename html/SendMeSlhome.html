@@ -3,9 +3,262 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Send Me SL</title>
+  <title>SendMe - Freetown's Flavor</title>
+  <link rel="stylesheet" href="../css/home.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
+<body class="font-poppins bg-white text-gray-900">
+
+  <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 ease-out" style="background-color: rgb(15, 81, 183); box-shadow: none;">
+    
+    <div class="relative container mx-auto px-6 py-4">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center">
+          <img src="/images/sendme-new-logo.png" alt="SendMe Logo" class="h-8 w-auto transition-all duration-300 brightness-1">
+        </div>
+
+        <nav class="hidden md:flex items-center">
+          <div class="bg-white/10 backdrop-blur-sm border-white/20 rounded-full px-8 py-3 flex items-center space-x-8 border transition-all duration-300">
+            <a href="#features" class="text-white hover:text-orange-400 transition-colors font-medium">Features</a>
+            <a href="#process" class="text-white hover:text-orange-400 transition-colors font-medium">Process</a>
+            <a href="#food" class="text-white hover:text-orange-400 transition-colors font-medium">Food</a>
+          </div>
+        </nav>
+
+        <div class="hidden md:flex">
+          <a href="https://wa.me/23280749409" target="_blank" rel="noopener noreferrer" class="bg-orange-500 hover:bg-orange-600 text-white transition-colors font-medium text-lg px-6 py-2 rounded-full">Customer Support</a>
+        </div>
+        <button class="md:hidden text-white transition-colors duration-300">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu h-6 w-6">
+            <line x1="4" x2="20" y1="12" y2="12"></line>
+            <line x1="4" x2="20" y1="6" y2="6"></line>
+            <line x1="4" x2="20" y1="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+    
+    <div class="absolute bottom-0 left-0 h-0.5 bg-orange-400 transition-all duration-300 ease-out" style="width: 0%;"></div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative text-white overflow-hidden" style="background-color:#0F51B7">
+    <div class="relative container mx-auto px-6 pt-28 pb-20"><div class="grid lg:grid-cols-2 gap-12 items-center">
+      <div class="text-center lg:text-left animate-on-scroll animate-in">
+        <h1 class="text-5xl lg:text-7xl font-black leading-tight mb-6">Your City's Flavor. <br>
+          <span class="text-orange-400">One Tap Away.</span></h1>
+          <p class="text-xl text-blue-100 mb-8 max-w-lg mx-auto lg:mx-0">Don't just eat. Discover. Experience the best local food Freetown has to offer, brought to you by the next generation of delivery.</p>
+          <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+            <a href="https://apps.apple.com/sl/app/send-me-ecommerce-delivery/id6743630077" target="_blank" rel="noopener noreferrer" class="transition-transform hover:scale-105">
+              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/size%3Dlg%2C%20Store%3DApple%2C%20Style%3DFilled%2C%20state%3Ddefault-LzMiZmNz6zuAwh55g6ob98eTiEDjq6.png" alt="Download on the App Store" class="h-14 w-auto"></a>
+              <a href="https://play.google.com/store/apps/details?id=com.sl.sendme.consumerapp&amp;hl=en_US" target="_blank" rel="noopener noreferrer" class="transition-transform hover:scale-105">
+                <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/size%3Dlg%2C%20Store%3DGoogle%20Play%2C%20Style%3DFilled%2C%20state%3Ddefault-j0Mk2vDX47oAzoIy62rqcVSDd2nonf.png" alt="Get it on Google Play" class="h-14 w-auto">
+              </a>
+            </div>
+          </div>
+
+          <div class="relative h-96 lg:h-auto animate-on-scroll animate-in">
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div class="relative w-80 h-96">
+                <div class="absolute transition-all duration-700 ease-in-out cursor-pointer z-10 transform -rotate-12 scale-90 opacity-70 hover:opacity-90 hover:-rotate-6" style="top: 32px; left: -64px;">
+                  <img src="../photo/mu.jpg" alt="SendMe App Food Menu" class="w-64 rounded-3xl shadow-2xl transition-shadow duration-300 hover:shadow-3xl">
+                </div>
+                <div class="absolute transition-all duration-700 ease-in-out cursor-pointer z-20 transform -rotate-6 scale-110 hover:-rotate-3" style="top: 0px; right: 0px;">
+                  <img src="../photo/fd.jpg" alt="SendMe App Restaurant List" class="w-64 rounded-3xl shadow-2xl transition-shadow duration-300 hover:shadow-3xl">
+                  <div class="absolute -bottom-2 -right-2 bg-blue-500 text-white px-3 py-1 rounded-full text-sm font-semibold animate-pulse">Active</div>
+                </div>
+                <div class="absolute -bottom-8 left-1/2 transform -translate-x-1/2 flex space-x-2 md:hidden">
+                  <button class="w-3 h-3 rounded-full transition-all duration-300 bg-gray-300"></button>
+                  <button class="w-3 h-3 rounded-full transition-all duration-300 bg-blue-500 scale-125"></button>
+                </div>
+              </div>
+            </div>
+            <div class="absolute bottom-4 left-1/2 transform -translate-x-1/2 text-center">
+              <p class="text-blue-100 text-sm font-medium">Discover amazing restaurants</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="absolute bottom-0 left-0 right-0">
+        <svg viewBox="0 0 1200 120" class="w-full h-12 fill-gray-50">
+          <path d="M0,120 C300,60 900,60 1200,120 L1200,120 L0,120 Z"></path>
+        </svg>
+      </div>
+
+    </section>
   
+  <section class="py-8 bg-gray-50 overflow-hidden">
+
+    <div class="flex animate-marquee">
+      <div class="flex items-center space-x-8 text-lg font-semibold text-gray-600 whitespace-nowrap">
+        <div class="flex items-center space-x-8">
+          <span>Crown Xpress</span>
+          <div class="w-2 h-2 bg-orange-500 rounded-full"></div>
+        </div>
+          <div class="flex items-center space-x-8"><span>Chami (House of Food)</span>
+            <div class="w-2 h-2 bg-orange-500 rounded-full"></div>
+          </div>
+            <div class="flex items-center space-x-8"><span>Lagoonda</span>
+              <div class="w-2 h-2 bg-orange-500 rounded-full"></div>
+            </div>
+              <div class="flex items-center space-x-8">
+                <span>Gigibonta</span>
+                <div class="w-2 h-2 bg-orange-500 rounded-full"></div>
+              </div>
+                <div class="flex items-center space-x-8">
+                  <span>City Sandwich</span>
+                  <div class="w-2 h-2 bg-orange-500 rounded-full"></div>
+                </div>
+                  <div class="flex items-center space-x-8">
+                    <span>Crown Xpress</span>
+                    <div class="w-2 h-2 bg-orange-500 rounded-full"></div>
+                  </div>
+                    <div class="flex items-center space-x-8">
+                      <span>Chami (House of Food)</span>
+                      <div class="w-2 h-2 bg-orange-500 rounded-full"></div>
+                    </div>
+                      <div class="flex items-center space-x-8">
+                        <span>Lagoonda</span>
+                        <div class="w-2 h-2 bg-orange-500 rounded-full"></div>
+                      </div>
+                    </div>
+                  </div>
+                </section>
+
+  <!-- Feature Highlights -->
+  <section class="py-16 px-4">
+    <h2 class="text-3xl font-semibold text-center mb-10">
+      More Than a Delivery App
+    </h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+      <div class="bg-gray-50 p-6 rounded-lg shadow text-center">
+        <div class="text-blue-600 text-4xl mb-4">📍</div>
+        <h3 class="text-xl font-bold mb-2">Real-Time Tracking</h3>
+        <p class="text-sm text-gray-600">
+          Know exactly where your order is, from the kitchen to your door with live GPS tracking.
+        </p>
+      </div>
+
+      <div class="bg-gray-50 p-6 rounded-lg shadow text-center">
+        <div class="text-blue-600 text-4xl mb-4">🍽️</div>
+        <h3 class="text-xl font-bold mb-2">Curated Local Selection</h3>
+        <p class="text-sm text-gray-600">
+          Discover the best local restaurants and hidden gems in Freetown, carefully selected for quality.
+        </p>
+      </div>
+
+      <div class="bg-gray-50 p-6 rounded-lg shadow text-center">
+        <div class="text-blue-600 text-4xl mb-4">⚡</div>
+        <h3 class="text-xl font-bold mb-2">Fast & Reliable</h3>
+        <p class="text-sm text-gray-600">
+          Quick delivery times with reliable service you can count on, every single time.
+        </p>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- How It Works -->
+  <section class="bg-gray-100 py-16 px-4">
+    <h2 class="text-3xl font-semibold text-center mb-10">
+      Simple. Fast. Delicious.
+    </h2>
+
+    <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+      <div class="bg-white p-6 rounded-lg shadow text-center">
+        <img src="../photo/bd.jpg" alt="" width="300" height="200" align-items="center">
+        <h3 class="text-xl font-bold mb-2">Browse & Discover</h3>
+        <p class="text-sm text-gray-600">
+          Explore local restaurants and find your perfect meal.
+        </p>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow text-center">
+        <img src="../photo/WhatsApp Image 2025-09-11 at 07.59.22_e4aeeb56.jpg" alt="" width="300" height="200" align-items="center">
+        <h3 class="text-xl font-bold mb-2">Order & Track</h3>
+        <p class="text-sm text-gray-600">
+          Place your order and track it in real-time until delivery.
+        </p>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Cultural Emphasis -->
+<section class="culture-section">
+    <h2>It's Not Just Food,<br>It's Culture.</h2>
+    <p>
+      We partner with the best local restaurants to bring you authentic flavors.
+      From 1/2 Chicken & Chips to savory meat pies, explore tastes that tell the
+      story of Freetown.
+    </p>
+
+    <div class="features">
+      <div><span class="check">✔</span> Fresh, local ingredients</div>
+      <div><span class="check">✔</span> Authentic recipes</div>
+      <div><span class="check">✔</span> Quality guaranteed</div>
+      <div><span class="check">✔</span> Supporting local business</div>
+    </div>
+
+    <div class="card">
+      <h3>Crispy Fried Chicken</h3>
+      <p>Golden, perfectly seasoned fried chicken – a beloved local favorite</p>
+      <div class="card-footer">
+        <div class="dots">
+          <span class="dot active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+        <span class="count">1 of 4</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- User Testimonials -->
+  <section class="bg-gray-50 py-16 px-4">
+    <h2 class="text-3xl font-semibold text-center mb-10">
+      What Our Users Say
+    </h2>
+
+    <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="bg-white p-6 rounded-lg shadow text-center">
+        <p class="text-sm italic text-gray-700 mb-4">
+          “The app is easy to use and makes ordering quite simple. It has really made things easy for me — I just hope they work on the time.”
+        </p>
+        <h4 class="font-bold text-blue-600">Sarah Johnson</h4>
+      </div>
+
+      <div class="bg-white p-6 rounded-lg shadow text-center">
+        <p class="text-sm italic text-gray-700 mb-4">
+          “They are the best currently. Impressive how they caught up with and overtook Express Errands. Great service, prompt responses, and amazing prices.”
+        </p>
+        <h4 class="font-bold text-blue-600">Sonia Pratt</h4>
+      </div>
+
+      <div class="bg-white p-6 rounded-lg shadow text-center">
+        <p class="text-sm italic text-gray-700 mb-4">
+          “Na so ur just try am oh. D food meet me saful na me ose. Una work on d delivery time nrmr. D rider tay small. But una keep it up.”
+        </p>
+        <h4 class="font-bold text-blue-600">Aminata Kamara</h4>
+      </div>
+    </div>
+    
+  </section>
+
+  <!-- App Download CTA -->
+  <section class="bg-blue-600 text-white py-16 px-4 text-center">
+  <section class="download-section">
+    <h2>Join the Movement.</h2>
+    <p>Download the SendMe app today. The future of food in Freetown is in your hands.</p>
+    <div class="store-buttons">
+      <a href="https://apps.apple.com/sl/app/send-me-ecommerce-delivery/id6743630077" target="_blank" rel="noopener noreferrer" class="transition-transform hover:scale-105">
+        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/size%3Dlg%2C%20Store%3DApple%2C%20Style%3DFilled%2C%20state%3Ddefault-LzMiZmNz6zuAwh55g6ob98eTiEDjq6.png" alt="Download on the App Store" class="h-14 w-auto"></a>
+      <a href="https://play.google.com/store" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play">
+      </a>
+    </div>
+  </section>
 </body>
 </html>
